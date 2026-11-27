@@ -8,8 +8,8 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 | Platform | Total Solved | Easy | Medium | Hard | Basic/School |
 | --- | --- | --- | --- | --- | --- |
 | LeetCode | 0 | 0 | 0 | 0 | - |
-| GeeksforGeeks | 16 | 0 | 12 | 2 | 2 |
-| **Total** | **16** | **0** | **12** | **2** | **2** |
+| GeeksforGeeks | 17 | 0 | 12 | 3 | 2 |
+| **Total** | **17** | **0** | **12** | **3** | **2** |
 
 ## Solved Problems
 
@@ -28,7 +28,8 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 | 11 | [Size of a Complete Binary Tree](https://practice.geeksforgeeks.org/problems/count-number-of-nodes-in-a-binary-tree/1) | GeeksforGeeks | Medium | JAVA | [Code](./GFG/Medium/0_SizeOfACompleteBinaryTree.java) |
 | 12 | [Smallest Divisor](https://practice.geeksforgeeks.org/problems/smallest-divisor/1) | GeeksforGeeks | Medium | JAVA | [Code](./GFG/Medium/0_SmallestDivisor.java) |
 | 13 | [Burning Tree](https://practice.geeksforgeeks.org/problems/burning-tree/1) | GeeksforGeeks | Hard | JAVA | [Code](./GFG/Hard/0_BurningTree.java) |
-| 14 | [Serialize and Deserialize a Binary Tree](https://practice.geeksforgeeks.org/problems/serialize-and-deserialize-a-binary-tree/1) | GeeksforGeeks | Hard | JAVA | [Code](./GFG/Hard/0_SerializeAndDeserializeABinaryTree.java) |
-| 15 | [Inorder Traversal](https://practice.geeksforgeeks.org/problems/inorder-traversal/1) | GeeksforGeeks | Basic | JAVA | [Code](./GFG/Basic/0_InorderTraversal.java) |
-| 16 | [Inorder Traversal](https://practice.geeksforgeeks.org/problems/inorder-traversal/1) | GeeksforGeeks | Basic | PYTHON | [Code](./GFG/Basic/0_InorderTraversal.py) |
+| 14 | [Longest Valid Parentheses Substring](https://practice.geeksforgeeks.org/problems/longest-valid-parentheses5657/1) | GeeksforGeeks | Hard | JAVA | [Code](./GFG/Hard/0_LongestValidParenthesesSubstring.java) |
+| 15 | [Serialize and Deserialize a Binary Tree](https://practice.geeksforgeeks.org/problems/serialize-and-deserialize-a-binary-tree/1) | GeeksforGeeks | Hard | JAVA | [Code](./GFG/Hard/0_SerializeAndDeserializeABinaryTree.java) |
+| 16 | [Inorder Traversal](https://practice.geeksforgeeks.org/problems/inorder-traversal/1) | GeeksforGeeks | Basic | JAVA | [Code](./GFG/Basic/0_InorderTraversal.java) |
+| 17 | [Inorder Traversal](https://practice.geeksforgeeks.org/problems/inorder-traversal/1) | GeeksforGeeks | Basic | PYTHON | [Code](./GFG/Basic/0_InorderTraversal.py) |
 <!-- COMMITDSA_END -->
