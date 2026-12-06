@@ -7,5 +7,5 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 
 | Platform | Total Solved | Easy | Medium | Hard | Basic/School | Rank / Score |
 | --- | --- | --- | --- | --- | --- | --- |
-| [GeeksforGeeks](https://www.geeksforgeeks.org/profile/siddhidabholkar17) | 211 | 75 | 80 | 8 | 48 | Score: 512 |
+| [GeeksforGeeks](https://www.geeksforgeeks.org/profile/siddhidabholkar17) | 212 | 75 | 80 | 9 | 48 | Score: 520 |
 <!-- COMMITDSA_END -->
